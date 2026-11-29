@@ -69,10 +69,6 @@ The mathematical foundation is described in the accompanying report (see `docs/t
 - NTK analysis for convergence.
 - RBF interpolation and Nelder–Mead for optimization.
 
-## 🤝 Contributing
-
-This project is part of an ongoing research effort. If you want to contribute or use the code for your own studies, please open an issue or contact the authors.
-
 ## 📄 License
 
 [MIT](LICENSE)
